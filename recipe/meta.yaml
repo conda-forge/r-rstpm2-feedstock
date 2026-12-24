@@ -3,7 +3,7 @@
 
 package:
   name: r-rstpm2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5e11679a69f0ec4e643ba9af0a6b076414b71efa516c0b5951b9c49504418bc9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
